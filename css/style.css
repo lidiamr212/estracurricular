@@ -812,6 +812,24 @@ background-color: var(--azulClaro);
  .precio{margin-top:0}
 }
 
+.link{
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.10rem;
+  text-decoration-color: currentColor;
+  transition: color 150ms ease, text-decoration-color 150ms ease, opacity 150ms ease;
+}
+
+.link:hover {
+  opacity: 0.72;
+}
+
+.link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
 
 /* 3. Footer
    ========================================================================== */
